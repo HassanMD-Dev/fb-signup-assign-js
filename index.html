@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SignUp</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <img
+        src="https://static.xx.fbcdn.net/rsrc.php/y1/r/4hZ1LkFP2sW.webp"
+        alt=""
+      />
+      <h2>Get started on Facebook</h2>
+      <p class="fp">
+        Create an account to connect with friends, family and communities of
+        people who share your interests.
+      </p>
+      <form class="signup-form">
+        <div id="name">
+          <label for="name">Name</label>
+          <input type="text" name="first" id="first" placeholder="First name" />
+          <input
+            type="text"
+            name="surename"
+            id="surename"
+            placeholder="Surename"
+          />
+        </div>
+        <div id="dob">
+          <label for="">Date of birth</label>
+          <select name="day" id="day">
+            <option value="day" class="db">Day</option>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+          </select>
+          <select name="month" id="month">
+            <option class="db">Month</option>
+            <option>Jan</option>
+            <option>Feb</option>
+            <option>March</option>
+            <option>April</option>
+          </select>
+          <select name="year" id="year">
+            <option class="db">Year</option>
+            <option>2026</option>
+            <option>2025</option>
+            <option>2024</option>
+            <option>2023</option>
+          </select>
+        </div>
+        <div id="gender">
+          <label for="gender">Gender</label>
+          <select id="gend">
+            <option>Select Your Gender</option>
+            <option>Female</option>
+            <option>Male</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div id="mob-email">
+          <label for="email">Mobile number or email address </label>
+          <input
+            type="email"
+            name="email"
+            id="email"
+            placeholder="Mobile number or email address"
+          />
+          <p>
+            You may receive notifications from us.
+            <a href="#">Learn why we ask for your contact information</a>
+          </p>
+        </div>
+        <div id="passwd">
+          <label for="password">Password</label>
+          <input
+            type="password"
+            name="password"
+            id="password"
+            placeholder="Password"
+          />
+        </div>
+        <p class="sp">
+          People who use our service may have uploaded your contact information
+          to Facebook. <a href="#">Learn more</a>
+        </p>
+        <p class="tp">
+          By tapping Submit, you agree to create an account and to Facebook's
+          <a href="#">Terms, Privacy Policy</a> and
+          <a href="#">Cookies Policy</a>
+        </p>
+        <p class="fp">
+          The <a href="#">Privacy Policy</a> describes the ways we can use the
+          information we collect when you create an account. For example, we use
+          this information to provide, personalise and improve our products,
+          including ads.
+        </p>
+        <button type="button" class="sub" id="submit" onclick="submitHandler()">
+          Submit
+        </button>
+        <br />
+        <button class="already">
+          <a href="/HTML/index.html">I already hane an account</a>
+        </button>
+      </form>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
