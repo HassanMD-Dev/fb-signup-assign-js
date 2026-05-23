@@ -36,10 +36,16 @@ const submitHandler = () => {
     email.style.borderColor = "#ff0000";
     password.style.borderColor = "#ff0000";
 
+    alert("Please fill all field");
+
+    return;
+  }
+  if (password.value.length < 8) {
+    alert("Password above 8 character");
     return;
   }
 
-  alert("Form Submitted Successfully.");
+  alert("Signup Form Submitted Successfully.");
 
   const userObj = {
     name: `${firstName.value} ${sureName.value}`,
